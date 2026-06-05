@@ -1,0 +1,478 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>에이텍모빌리티 | ATEC Mobility</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700&family=Noto+Sans+KR:wght@400;500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css"/>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+<!-- TICKER STRIP -->
+<div class="ticker-strip">
+  <div class="ts-logo-bar">
+    <div class="rb-stripe"></div>
+    <span>ATEC MOBILITY</span>
+  </div>
+  <span class="ts-dot loading" id="tsDot"></span>
+  <span class="ts-label">KOSDAQ</span>
+  <span class="ts-code">224110</span>
+  <div class="ts-divider"></div>
+  <span class="ts-price" id="tsPrice">--</span>
+  <span class="ts-change flat" id="tsChange">--</span>
+  <div class="ts-divider"></div>
+  <span class="ts-meta">시가&nbsp;<b id="tsMeta1">--</b></span>
+  <span class="ts-meta">거래량&nbsp;<b id="tsMeta2">--</b></span>
+  <span class="ts-meta">시총&nbsp;<b id="tsMeta3">--</b></span>
+  <span class="ts-time" id="tsTime">데이터 로딩 중...</span>
+</div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">
+    <div class="logo-mark">
+      <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+    </div>
+    <div class="logo-text">
+      <span class="l1">ATEC Mobility</span>
+      <span class="l2">Smart Mobility Solutions</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#business">Business</a></li>
+    <li><a href="#technology">Technology</a></li>
+    <li><a href="#stock">IR</a></li>
+    <li><a href="#clients">Clients</a></li>
+    <li><a href="#about">About</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Contact Us</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="speed-lines" id="speedLines"></div>
+  <div class="hero-red-slash"></div>
+  <div class="hero-accent-line"></div>
+  <div class="hero-number">AT</div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <div class="e-bar"></div>
+      <span>대한민국 스마트 모빌리티 선도 기업</span>
+    </div>
+    <h1>
+      미래 교통의<br/>
+      <span class="line-red">새로운</span><br/>
+      <span class="line-yellow">기준</span>
+    </h1>
+    <p>에이텍모빌리티는 AFC 자동요금징수 시스템부터 자율주행 관제까지,<br/>
+    대한민국 대중교통 인프라를 혁신하는 IT·교통 전문 기업입니다.</p>
+    <div class="hero-actions">
+      <a href="#business" class="btn-rb">사업영역 보기</a>
+      <a href="#contact" class="btn-rb-outline">도입 문의</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hs-item">
+        <span class="hs-num">2015</span>
+        <div class="hs-label">설립연도</div>
+      </div>
+      <div class="hs-item">
+        <span class="hs-num">3</span>
+        <div class="hs-label">핵심 사업부문</div>
+      </div>
+      <div class="hs-item">
+        <span class="hs-num">AFC</span>
+        <div class="hs-label">자동요금징수 전문</div>
+      </div>
+      <div class="hs-item">
+        <span class="hs-num">KQ</span>
+        <div class="hs-label">KOSDAQ 상장</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="sb-item">
+    <span class="sb-num">10+</span>
+    <div class="sb-label">Years of Excellence</div>
+  </div>
+  <div class="sb-item">
+    <span class="sb-num">AFC</span>
+    <div class="sb-label">자동요금징수 전문</div>
+  </div>
+  <div class="sb-item">
+    <span class="sb-num">#1</span>
+    <div class="sb-label">교통카드 시스템</div>
+  </div>
+  <div class="sb-item">
+    <span class="sb-num">224110</span>
+    <div class="sb-label">KOSDAQ 종목코드</div>
+  </div>
+</div>
+
+<!-- BUSINESS -->
+<section id="business">
+  <div class="s-eyebrow"><div class="e-bar"></div><span>Business</span></div>
+  <div class="s-title">핵심 사업 영역</div>
+  <p class="s-sub">교통 요금결제부터 스마트 관제, RFID 물류 자동화까지 모빌리티 전 분야에 걸친 통합 솔루션을 제공합니다.</p>
+  <div class="biz-grid">
+    <div class="biz-card fade-up">
+      <span class="biz-num">01 / Payment</span>
+      <span class="biz-icon">💳</span>
+      <h3>교통요금<br/>결제시스템</h3>
+      <p>버스, 택시, 철도 등 다양한 대중교통 수단의 요금 징수 단말기 및 티머니 결제 시스템을 개발·공급·유지보수합니다.</p>
+      <div class="biz-tags">
+        <span class="biz-tag">T-money</span>
+        <span class="biz-tag">버스 단말기</span>
+        <span class="biz-tag">택시 미터기</span>
+        <span class="biz-tag">철도 AFC</span>
+      </div>
+    </div>
+    <div class="biz-card fade-up">
+      <span class="biz-num">02 / Control</span>
+      <span class="biz-icon">🚦</span>
+      <h3>스마트 교통<br/>및 관제</h3>
+      <p>버스정보안내단말기(BIT), 택시 운행기록계(DTG), 자율주행 관제 시스템, 통근·통학버스 솔루션 등 지능형 교통 관제를 제공합니다.</p>
+      <div class="biz-tags">
+        <span class="biz-tag">BIT 단말기</span>
+        <span class="biz-tag">DTG</span>
+        <span class="biz-tag">자율주행 관제</span>
+        <span class="biz-tag">통근버스</span>
+      </div>
+    </div>
+    <div class="biz-card fade-up">
+      <span class="biz-num">03 / Logistics</span>
+      <span class="biz-icon">📦</span>
+      <h3>RFID 응용<br/>및 물류 자동화</h3>
+      <p>전자태그(RFID) 기반 스마트락 시스템과 하이브리드 휠소터 등 물류 자동화 장비를 공급합니다.</p>
+      <div class="biz-tags">
+        <span class="biz-tag">RFID 스마트락</span>
+        <span class="biz-tag">휠소터</span>
+        <span class="biz-tag">공유자전거</span>
+        <span class="biz-tag">물류 자동화</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TECHNOLOGY -->
+<section id="technology">
+  <div class="s-eyebrow"><div class="e-bar"></div><span>Technology</span></div>
+  <div class="s-title">검증된 기술력</div>
+  <p class="s-sub">10년 이상 국내 대중교통 인프라를 지탱해온 핵심 기술 역량입니다.</p>
+  <div class="tech-layout">
+    <div class="tech-list">
+      <div class="tech-item fade-up">
+        <div class="t-icon">⚡</div>
+        <div>
+          <h4>AFC 자동요금징수 엔진</h4>
+          <p>실시간 결제 처리·정산 및 다중 교통수단 통합 관리. 수백만 건의 일일 거래를 무중단으로 처리합니다.</p>
+        </div>
+      </div>
+      <div class="tech-item fade-up">
+        <div class="t-icon">📡</div>
+        <div>
+          <h4>실시간 관제 플랫폼</h4>
+          <p>GPS·IoT 기반 차량 위치 추적, 운행 데이터 분석, 이상 상황 자동 감지 및 알림 시스템.</p>
+        </div>
+      </div>
+      <div class="tech-item fade-up">
+        <div class="t-icon">🔒</div>
+        <div>
+          <h4>보안 결제 인프라</h4>
+          <p>금융 수준의 암호화 기술과 비접촉 NFC·RFID 통신으로 안전하고 빠른 결제 환경을 구현합니다.</p>
+        </div>
+      </div>
+      <div class="tech-item fade-up">
+        <div class="t-icon">🤖</div>
+        <div>
+          <h4>자율주행 통합 관제</h4>
+          <p>자율주행 차량의 실시간 모니터링과 원격 제어, 이상 감지 및 비상 대응 시스템을 제공합니다.</p>
+        </div>
+      </div>
+    </div>
+    <div class="tech-visual">
+      <div class="tv-header"><div class="dot"></div><span>Service Flow</span></div>
+      <div>
+        <div class="tv-step">
+          <div class="tv-num">01</div>
+          <div class="tv-text">
+            <h5>승객 탑승 / 결제</h5>
+            <p>NFC·교통카드 태그 → AFC 단말기 실시간 인증</p>
+          </div>
+        </div>
+        <div class="tv-step">
+          <div class="tv-num">02</div>
+          <div class="tv-text">
+            <h5>데이터 수집·전송</h5>
+            <p>운행 기록 자동 수집 → 중앙 서버 실시간 전송</p>
+          </div>
+        </div>
+        <div class="tv-step">
+          <div class="tv-num">03</div>
+          <div class="tv-text">
+            <h5>관제 센터 모니터링</h5>
+            <p>BIT·DTG 데이터 통합 분석 → 이상 감지 알림</p>
+          </div>
+        </div>
+        <div class="tv-step">
+          <div class="tv-num">04</div>
+          <div class="tv-text">
+            <h5>정산 및 리포트</h5>
+            <p>티머니 정산 연동 → 운수사 정산 데이터 제공</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STOCK -->
+<section id="stock">
+  <div class="s-eyebrow"><div class="e-bar"></div><span>Investor Relations</span></div>
+  <div class="s-title">주가 정보</div>
+  <p class="s-sub">에이텍모빌리티(224110) KOSDAQ 실시간 주가 — Yahoo Finance 제공</p>
+  <div class="stock-layout">
+    <div class="stock-info-panel">
+      <div class="sip-header">
+        <div class="sip-name">에이텍모빌리티</div>
+        <div class="sip-code">224110 · KQ</div>
+      </div>
+      <div class="sip-price" id="sipPrice"><span>₩</span>--</div>
+      <div class="sip-change-row">
+        <span class="sip-chg flat" id="sipChg">--</span>
+        <span class="sip-pct flat" id="sipPct">--%</span>
+      </div>
+      <div class="sip-grid">
+        <div class="sip-row"><span class="sr-label">시가</span><span class="sr-val" id="sipOpen">--</span></div>
+        <div class="sip-row"><span class="sr-label">전일 종가</span><span class="sr-val" id="sipPrev">--</span></div>
+        <div class="sip-row"><span class="sr-label">고가</span><span class="sr-val" id="sipHigh">--</span></div>
+        <div class="sip-row"><span class="sr-label">저가</span><span class="sr-val" id="sipLow">--</span></div>
+        <div class="sip-row"><span class="sr-label">거래량</span><span class="sr-val" id="sipVol">--</span></div>
+        <div class="sip-row"><span class="sr-label">시가총액</span><span class="sr-val" id="sipMkt">--</span></div>
+      </div>
+      <div class="sip-range">
+        <div class="sip-range-label">52주 범위</div>
+        <div class="range-bar-wrap">
+          <div class="range-bar-fill" id="rangeBarFill" style="width:50%"></div>
+          <div class="range-bar-dot" id="rangeBarDot" style="left:50%"></div>
+        </div>
+        <div class="range-ends">
+          <span id="range52Low">--</span>
+          <span id="range52High">--</span>
+        </div>
+      </div>
+      <div class="stock-error" id="stockError">
+        주가 데이터를 불러오지 못했습니다.<br/>
+        <a href="https://finance.naver.com/item/main.naver?code=224110" target="_blank" style="color:var(--rb-red)">네이버 금융에서 확인하기 →</a>
+      </div>
+      <div class="sip-update" id="sipUpdate">
+        <span id="sipUpdateTime">--</span>
+        <button class="sip-refresh" onclick="fetchStockData()">새로고침</button>
+      </div>
+    </div>
+    <div class="stock-chart-panel">
+      <div class="scp-header">
+        <div class="scp-title">Price Chart</div>
+        <div class="scp-tabs">
+          <button class="scp-tab active" onclick="changeRange('1mo','1d',this)">1M</button>
+          <button class="scp-tab" onclick="changeRange('3mo','1d',this)">3M</button>
+          <button class="scp-tab" onclick="changeRange('6mo','1wk',this)">6M</button>
+          <button class="scp-tab" onclick="changeRange('1y','1wk',this)">1Y</button>
+        </div>
+      </div>
+      <div class="chart-wrap">
+        <div class="chart-loading" id="chartLoading">
+          <div class="spinner"></div>
+          <span>차트 데이터 로딩 중...</span>
+        </div>
+        <canvas id="stockChart" style="display:none"></canvas>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTS -->
+<section id="clients">
+  <div class="s-eyebrow"><div class="e-bar"></div><span>Clients</span></div>
+  <div class="s-title">주요 고객 및 파트너</div>
+  <p class="s-sub">서울특별시를 포함한 국내 주요 운수사 및 공공기관과 함께 더 나은 교통 환경을 만들어가고 있습니다.</p>
+  <div class="clients-grid">
+    <div class="client-item fade-up"><span class="c-icon">🏙️</span>서울특별시<br/>교통카드 시스템</div>
+    <div class="client-item fade-up"><span class="c-icon">🚌</span>국내 주요<br/>버스 운수사</div>
+    <div class="client-item fade-up"><span class="c-icon">🚕</span>택시 운수<br/>법인·개인</div>
+    <div class="client-item fade-up"><span class="c-icon">🚆</span>철도·지하철<br/>운영기관</div>
+    <div class="client-item fade-up"><span class="c-icon">🏢</span>공공기관 및<br/>지자체</div>
+    <div class="client-item fade-up"><span class="c-icon">📦</span>물류·유통<br/>기업</div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-bg-num">224110</div>
+  <div class="s-eyebrow"><div class="e-bar"></div><span>About Us</span></div>
+  <div class="s-title">에이텍모빌리티 소개</div>
+  <p class="s-sub">2015년 (주)에이텍에서 인적분할하여 설립된 에이텍모빌리티는, 스마트 모빌리티 전문 기업으로 성장하고 있습니다.</p>
+  <div class="about-cards">
+    <div class="about-card fade-up">
+      <span class="a-icon">🏛️</span>
+      <h4>설립 배경</h4>
+      <p>2015년 (주)에이텍 인적분할로 설립. 구 에이텍티앤에서 에이텍모빌리티로 사명 변경 후 모빌리티 전문 기업으로 도약</p>
+    </div>
+    <div class="about-card fade-up">
+      <span class="a-icon">📈</span>
+      <h4>KOSDAQ 상장</h4>
+      <p>코스닥 상장을 통해 투명한 경영과 지속적인 기술 투자를 이어가는 공개 기업</p>
+    </div>
+    <div class="about-card fade-up">
+      <span class="a-icon">🔬</span>
+      <h4>R&D 중심 경영</h4>
+      <p>자율주행 관제 및 스마트 결제 기술을 중심으로 차세대 모빌리티 신사업을 지속 확장</p>
+    </div>
+    <div class="about-card fade-up">
+      <span class="a-icon">🌏</span>
+      <h4>미래 비전</h4>
+      <p>국내를 넘어 글로벌 스마트시티 교통 인프라 시장으로 진출하는 모빌리티 선도 기업</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="s-eyebrow"><div class="e-bar"></div><span>Contact</span></div>
+  <div class="contact-layout">
+    <div class="contact-info">
+      <h3>도입 및<br/><span>제품 문의</span></h3>
+      <p>교통요금결제, 관제 시스템, RFID 솔루션 도입에 관한 문의를 남겨주시면 담당자가 빠르게 연락드리겠습니다.</p>
+      <div class="contact-detail">
+        <div class="contact-detail-item"><div class="d-icon">🏢</div><span>에이텍모빌리티 주식회사</span></div>
+        <div class="contact-detail-item"><div class="d-icon">📍</div><span>경기도 성남시 분당구 판교로 289 에이텍빌딩</span></div>
+        <div class="contact-detail-item"><div class="d-icon">📞</div><span>031-698-8700</span></div>
+        <div class="contact-detail-item"><div class="d-icon">🌐</div><span>www.atecmobility.com</span></div>
+      </div>
+    </div>
+    <div class="contact-form">
+      <div class="form-row">
+        <div class="form-group"><label>회사명</label><input type="text" placeholder="회사명을 입력하세요"/></div>
+        <div class="form-group"><label>담당자명</label><input type="text" placeholder="담당자명"/></div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label>연락처</label><input type="tel" placeholder="010-0000-0000"/></div>
+        <div class="form-group"><label>이메일</label><input type="email" placeholder="email@company.com"/></div>
+      </div>
+      <div class="form-group">
+        <label>문의 분야</label>
+        <select>
+          <option value="">문의 분야를 선택하세요</option>
+          <option>교통요금결제시스템</option>
+          <option>스마트 교통·관제 솔루션</option>
+          <option>RFID 및 물류 자동화</option>
+          <option>자율주행 관제 시스템</option>
+          <option>기타</option>
+        </select>
+      </div>
+      <div class="form-group"><label>문의 내용</label><textarea rows="4" placeholder="도입 규모, 요구 사항 등 상세 내용을 입력해 주세요"></textarea></div>
+      <button class="form-submit" id="formBtn">SEND MESSAGE →</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="fb-logo"><span>ATEC</span> MOBILITY</div>
+      <div class="fb-sub">Smart Mobility Solutions Since 2015</div>
+      <p>에이텍모빌리티는 대한민국 대중교통 AFC 시스템 및 스마트 모빌리티 솔루션을 선도하는 IT·교통 인프라 전문 기업입니다.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Business</h5>
+      <ul>
+        <li><a href="#business">교통요금결제시스템</a></li>
+        <li><a href="#business">스마트 교통 관제</a></li>
+        <li><a href="#business">RFID·물류 자동화</a></li>
+        <li><a href="#business">자율주행 관제</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Company</h5>
+      <ul>
+        <li><a href="#about">회사 소개</a></li>
+        <li><a href="#clients">주요 고객</a></li>
+        <li><a href="#technology">기술력</a></li>
+        <li><a href="#stock">IR 정보</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Support</h5>
+      <ul>
+        <li><a href="#contact">제품 문의</a></li>
+        <li><a href="#contact">기술 지원</a></li>
+        <li><a href="#contact">파트너십</a></li>
+        <li><a href="#contact">뉴스룸</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 ATEC Mobility Co., Ltd. All rights reserved.</span>
+    <div class="rb-bar"><div class="b1"></div><div class="b2"></div></div>
+    <span>개인정보처리방침 · 이용약관</span>
+  </div>
+</footer>
+
+<script>
+  // Nav scroll
+  const navbar = document.getElementById("navbar");
+  window.addEventListener("scroll", function() {
+    navbar.classList.toggle("scrolled", window.scrollY > 10);
+  });
+
+  // Speed lines
+  const sl = document.getElementById("speedLines");
+  if (sl) {
+    for (let i = 0; i < 8; i++) {
+      const line = document.createElement("div");
+      line.className = "speed-line";
+      line.style.cssText = [
+        "top:" + (10 + Math.random() * 80) + "%",
+        "width:" + (15 + Math.random() * 20) + "%",
+        "animation-duration:" + (0.8 + Math.random() * 1.4) + "s",
+        "animation-delay:" + (Math.random() * 2) + "s",
+        "opacity:" + (0.3 + Math.random() * 0.5)
+      ].join(";");
+      sl.appendChild(line);
+    }
+  }
+
+  // Fade-up
+  const fadeEls = document.querySelectorAll(".fade-up");
+  const observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry, i) {
+      if (entry.isIntersecting) {
+        setTimeout(function() { entry.target.classList.add("visible"); }, i * 80);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {threshold: 0.1});
+  fadeEls.forEach(function(el) { observer.observe(el); });
+
+  // Form
+  document.getElementById("formBtn").addEventListener("click", function() {
+    this.textContent = "✓ 문의가 접수되었습니다";
+    this.style.background = "#00d68f";
+    var btn = this;
+    setTimeout(function() {
+      btn.textContent = "SEND MESSAGE →";
+      btn.style.background = "";
+    }, 3000);
+  });
+</script>
+<script src="stock.js"></script>
+</body>
+</html>
